@@ -2,8 +2,14 @@
 
 ## Objective
 To study drivers' reaction to a hazardous situation and identify the factors that are essential in avoiding a motor-vehicle crash
+
 Aim 1: identify appropriate measures to quantify the urgency of an hazardous situation
+
 Aim 2: identify appropriate measures to describe driver state that is critical to the cause of motor-vehicle crashes
+
 Aim 3: build quantitative models to link situational urgency and driver state with the outcomes 
 
-## 
+## Methods
+### Data set
+* 100-car driving data
+* 
