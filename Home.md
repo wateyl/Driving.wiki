@@ -43,7 +43,7 @@ target: crashes/near-crashes
 
 exploratory variables: urgency of the situation and driver state
 
-### 4. Narrative analysis and literature review
+### 4. Narrative analysis and [literature review](https://github.com/wateyl/Driving/wiki/Literature-Review)
 
 ### 5. Simulation
 
