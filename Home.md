@@ -12,4 +12,14 @@ Aim 3: build quantitative models to link situational urgency and driver state wi
 ## Methods
 ### Data set
 * 100-car driving data
-* 
+
+  |Types|Eye Glances|Time-Series|Narrative|
+  |---|:---:|---|---|
+  | Crashes  | yes  | yes  | yes  |
+  | Near-crashes  | yes  | yes  | yes  |
+  | BL(5000 epoches)  | yes  |   | yes  |
+
+* Crashes: NHTHSA EDR 12 seconds before a crash
+* CIREN: crash injury research engineering network
+
+ 
