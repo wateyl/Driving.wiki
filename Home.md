@@ -10,7 +10,7 @@ Aim 2: identify appropriate measures to describe driver state that is critical t
 Aim 3: build quantitative models to link situational urgency and driver state with the outcomes 
 
 ## Methods
-### Data set
+### 1. Data set
 * 100-car driving data
 
   |Types|Eye Glances|Time-Series|Narrative|
@@ -22,7 +22,7 @@ Aim 3: build quantitative models to link situational urgency and driver state wi
 * Crashes: NHTHSA EDR 12 seconds before a crash (alternative)
 * CIREN: crash injury research engineering network (alternative)
 
-### Data Preparation
+### 2. Data Preparation
 *  Merge eye glance and time series data 
 
 *  Quantify the urgency of driving situation
@@ -33,7 +33,7 @@ Aim 3: build quantitative models to link situational urgency and driver state wi
 
 *  Identify driver state
 
-### Build the models 
+### 3. Build the models 
 
 * to examine the effects of urgency and driver state on the outcomes (crashes or near-crashes)
 
@@ -43,8 +43,8 @@ target: crashes/near-crashes
 
 exploratory variables: urgency of the situation and driver state
 
-### Narrative analysis and literature review
+### 4. Narrative analysis and literature review
 
-### Simulation
+### 5. Simulation
 
 to explore various outcomes by changing the value of the critical factors
